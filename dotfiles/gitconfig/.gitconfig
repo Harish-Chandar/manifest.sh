@@ -1,3 +1,7 @@
 [user]
 	name = Harish Chandar
 	email = 149600195+Harish-Chandar@users.noreply.github.com
+[diff]
+	algorithm = histogram
+[core]
+	excludesfile = /home/harish/.gitignore_global

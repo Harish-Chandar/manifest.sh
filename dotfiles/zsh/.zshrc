@@ -1,14 +1,16 @@
 export EDITOR='nvim'
 
-# Load your recovered PATH
+for _secret in "$HOME"/.config/secrets/*.sh; do
+	[ -r "$_secret" ] && source "$_secret"
+done
+unset _secret
+
 export PATH="$(cat ~/recovered_path.txt)"
-export PATH="$HOME/.local/bin:$PATH"
 export STARSHIP_CONFIG="$HOME/.config/starship.toml"
 
 # Add conda/miniconda initialization if present in recovered_path
 # (e.g. export PATH="$HOME/miniconda3/bin:$PATH")
 
-# Load your aliases
 source ~/recovered_aliases.txt
 
 fzf () {

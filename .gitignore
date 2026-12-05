@@ -1,0 +1,6 @@
+
+# secrets — never commit
+.env
+.config/secrets/
+secrets/
+*.secret
